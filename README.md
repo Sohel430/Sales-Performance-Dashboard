@@ -47,5 +47,6 @@ The main objective of this project is to analyze sales data, identify business t
 I welcome your feedback and suggestions. They will help me continue improving my data analysis and dashboard development skills.
 
 Grow | Learn | Contribute 🚀
+
 🔖 Tags
 Microsoft Excel Sales Analysis Data Analytics Excel Dashboard Data Visualization Business Intelligence
