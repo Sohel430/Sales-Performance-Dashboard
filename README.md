@@ -1,55 +1,45 @@
 Sales Performance Dashboard | Microsoft Excel
-An interactive Excel dashboard designed to analyze sales performance and
-present key business insights through KPI cards, charts, and slicers.
-Dashboard Preview
-![Uploading image.png…]()
+📊 Project Overview
+This project presents an interactive Sales Performance Dashboard developed using Microsoft Excel. The dashboard provides a clear overview of business performance and helps explore sales insights across regions, product categories, products, customers, payment methods, and time periods.
+🖼️ Dashboard Preview
 
-Note: Upload the dashboard screenshot to this GitHub repository
-and name the image dashboard.png so the preview above displays
-correctly.
-
-Key Performance Indicators (KPIs)
-The dashboard highlights five KPI cards:
-
-  KPI                             Value
-  Total Units Sold               38,114
-Total Gross Sales              38,114
-Total Net Sales          9,387,822.11
-Total Profit             2,017,439.84
-Total Average Profit          403.488
-Dashboard Analysis
-The dashboard includes the following analysis:
+📌 Key Performance Indicators (KPIs)
+The dashboard highlights five key KPI cards:
+- Total Units Sold: 38,114
+- Total Gross Sales: 38,114
+- Total Net Sales: 9,387,822.11
+- Total Profit: 2,017,439.84
+- Total Average Profit: 403.488
+📈 Dashboard Features
 - Region-wise Sales Analysis
 - Category-wise Sales Analysis
-- Product-wise Sales and Profit
+- Product-wise Sales Analysis
+- Product-wise Profit Analysis
 - Monthly Sales Trends
 - Yearly Sales Trends
 - Payment Method Analysis
 - Customer Segment Analysis
 - Category-wise Discount Analysis
-Tools and Techniques
+- Interactive filters for Region, Category, and Year
+🎯 Project Objective
+The main objective of this project is to analyze sales data, identify business trends, and present meaningful insights through an interactive Excel dashboard. It helps users explore sales performance and understand how different regions, categories, products, and customer segments contribute to business results.
+🛠️ Tools & Technologies
 - Microsoft Excel
 - Pivot Tables
 - Pivot Charts
 - Interactive Slicers
 - Data Analysis
 - Data Visualization
-Project Objective
-The objective of this project is to turn sales data into meaningful
-business insights. The interactive dashboard helps users explore sales
-performance across regions, categories, products, time periods, customer
-segments, and payment methods.
-What I Learned
-- Organizing and analyzing sales data in Excel
-- Creating KPI cards for business performance monitoring
+📚 What I Learned
+- Organizing and analyzing sales data using Excel
+- Creating KPI cards to summarize business performance
 - Building Pivot Tables and Pivot Charts
-- Using interactive slicers to filter dashboard results
-- Presenting data through clear and useful visualizations
-Feedback
-I welcome your feedback and suggestions to help me improve my data
-analysis and dashboard development skills.
+- Using interactive slicers to filter dashboard insights
+- Comparing sales and profit across different dimensions
+- Presenting business information through visual dashboards
+💬 Feedback
+I welcome your feedback and suggestions. They will help me continue improving my data analysis and dashboard development skills.
 
 Grow | Learn | Contribute 🚀
-Tags
-Excel Sales Analysis Data Analytics Dashboard
-Data Visualization Business Intelligence
+🔖 Tags
+Microsoft Excel Sales Analysis Data Analytics Excel Dashboard Data Visualization Business Intelligence
